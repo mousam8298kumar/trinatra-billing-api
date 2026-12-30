@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE =  "https://trinatra-billing-api.onrender.com";;
 const TOKEN_KEY = "trinatra_token";
 
 const PAGE_META = {
