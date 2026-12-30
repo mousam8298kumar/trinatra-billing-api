@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local SQLite database
+trinatra.db
+*.db
+
+# Environment & secrets
+.env
+
+# Postman local workspace & auto-saved requests (may contain real passwords/tokens)
+.postman/
+postman/collections/
+postman/globals/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
